@@ -1,0 +1,8 @@
+# OS / Office / Tableau temp files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*.xlsx
+~$*.csv
+*.twb~
+*.tmp
